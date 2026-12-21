@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ko" class="dark">
 <head>
@@ -170,6 +171,13 @@
   <!-- Main Content -->
   <main class="max-w-5xl mx-auto px-4 py-6 pb-24 space-y-6">
 
+    <!-- Active Topic Indicator (다른 페이지로 넘어가면 항상 가장 상단에 고정) -->
+    <div id="activeTopicBanner" class="hidden sticky top-0 z-30 flex items-center justify-between gap-2 bg-[#0b1120]/95 backdrop-blur-md border border-rose-800/60 rounded-xl px-4 py-2.5 text-xs shadow-lg shadow-black/40">
+      <div class="flex items-center gap-2 text-rose-200 font-semibold min-w-0">
+        <span class="shrink-0">📌 선택된 주제:</span>
+        <strong id="activeTopicLabel" class="text-white truncate">소화기구 (2.1.1)</strong>
+      </div>
+
     <!-- ==========================================
          1. 나의 학습 진도율 (101 카드 크기 수준으로 축소 & 3개 항목 한 줄 배치)
     =========================================== -->
@@ -212,39 +220,6 @@
     </section>
 
     <!-- ==========================================
-         2. 주제별 화재안전기준 체계 (파일당 1개 단락)
-    =========================================== -->
-    <section class="space-y-3">
-      <div class="flex flex-wrap items-center justify-between gap-2">
-        <div class="flex items-center gap-2">
-          <span class="text-rose-400">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
-            </svg>
-          </span>
-          <h2 class="text-base sm:text-lg font-extrabold text-white">화재안전기준 (파일별 주제)</h2>
-        </div>
-        <button id="showAllTopicsBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold border transition bg-rose-600 text-white border-rose-500">
-          전체 보기
-        </button>
-      </div>
-
-      <!-- 파일 단위 주제 카드 그리드 (새 파일 추가 시 옆으로 자동 배치) -->
-      <div id="topicGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
-    </section>
-
-    <!-- Active Topic Indicator (다른 페이지로 넘어가면 항상 가장 상단에 고정) -->
-    <div id="activeTopicBanner" class="hidden sticky top-0 z-30 flex items-center justify-between gap-2 bg-[#0b1120]/95 backdrop-blur-md border border-rose-800/60 rounded-xl px-4 py-2.5 text-xs shadow-lg shadow-black/40">
-      <div class="flex items-center gap-2 text-rose-200 font-semibold min-w-0">
-        <span class="shrink-0">📌 선택된 주제:</span>
-        <strong id="activeTopicLabel" class="text-white truncate">소화기구 (2.1.1)</strong>
-      </div>
-      <button id="clearTopicFilterBtn" type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-rose-200 hover:text-white border border-slate-700 font-bold transition shrink-0">
-        ← 목록으로 돌아가기
-      </button>
-    </div>
-
-    <!-- ==========================================
          3. 모드 전환 탭 & 검색/필터 바
     =========================================== -->
     <div id="studyArea" class="flex flex-col md:flex-row md:items-center justify-between gap-3 pt-2 border-t border-slate-800/80">
@@ -272,10 +247,36 @@
         </button>
       </div>
     </div>
+
+    <!-- ==========================================
+         2. 주제별 화재안전기준 체계 (파일당 1개 단락)
+    =========================================== -->
+    <section class="space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span class="text-rose-400">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+            </svg>
+          </span>
+          <h2 class="text-base sm:text-lg font-extrabold text-white">화재안전기준 (파일별 주제)</h2>
+        </div>
+        <button id="showAllTopicsBtn" type="button" class="px-3 py-1.5 rounded-lg text-xs font-bold border transition bg-rose-600 text-white border-rose-500">
+          전체 보기
+        </button>
+      </div>
+
+      <!-- 파일 단위 주제 카드 그리드 (새 파일 추가 시 옆으로 자동 배치) -->
+      <div id="topicGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
+    </section>
+
+    
       <button id="clearTopicFilterBtn" type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-rose-200 hover:text-white border border-slate-700 font-bold transition shrink-0">
         ← 목록으로 돌아가기
       </button>
     </div>
+
+    
 
     <!-- ==========================================
          MODE 1: CLOZE (빈칸 넣기)
