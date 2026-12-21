@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
-  <title>소방시설관리사 화재안전기준 마스터 - NFTC 101 · 102 · 103 · 103A</title>
+  <title>소방시설관리사 화재안전기준 마스터 - NFTC 101 · 102</title>
   <!-- PWA / 모바일 앱 설치(전체화면) 메타 태그 -->
   <meta name="theme-color" content="#0b1120" />
   <meta name="mobile-web-app-capable" content="yes" />
@@ -117,7 +117,6 @@
           </div>
           <div>
             <h1 class="text-base sm:text-lg font-extrabold tracking-tight leading-tight text-white">소방시설관리사 · 화재안전기준 마스터 (NFTC 101 · 102 · 103 · 103A)</h1>
-            <p class="text-[11px] sm:text-xs font-medium text-slate-400">소화기구·자동소화장치 / 옥내소화전 / 스프링클러 / 간이스프링클러 · 제2조 기술기준 전 조항 무누락 · GitHub 이미지 연동</p>
           </div>
         </div>
 
@@ -150,7 +149,7 @@
           <span id="dday2Badge" class="font-extrabold">미설정</span>
         </span>
         <span class="ml-auto text-[11px] text-slate-400 hidden sm:inline">
-          총 <strong id="totalCountText" class="text-slate-200">0</strong>조항 · 이미지 슬롯 <strong id="totalImageSlotText" class="text-slate-200">0</strong>개
+          총 <strong id="totalCountText" class="text-slate-200">0</strong>조항 · 이미지 슬롯 <strong class="text-slate-200">12</strong>개
         </span>
       </div>
 
@@ -184,7 +183,7 @@
           </div>
           <div>
             <h2 class="text-sm sm:text-base font-extrabold text-white">나의 학습 진도율</h2>
-            <p class="text-[11px] sm:text-xs text-slate-400">핵심 기준 '암기 완료' 체크 및 플래시카드 마스터 결과가 클라우드 또는 브라우저에 자동 저장됩니다.</p>
+            <p class="text-[11px] sm:text-xs text-slate-400">핵심 기준 '암기 완료' 체크 및 플래시카드 마스터 결과가 클라우드에 자동 저장됩니다.</p>
           </div>
         </div>
         <div class="flex items-center gap-2.5 ml-auto">
@@ -202,15 +201,15 @@
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
         <div class="bg-[#0b1120] rounded-xl border border-slate-800/80 px-4 py-3 text-center">
           <p class="text-[11px] font-semibold text-slate-400 mb-1">암기 완료 기준 (빈칸)</p>
-          <p id="summaryMemorizedText" class="text-base sm:text-lg font-extrabold text-white">0 / 0</p>
+          <p id="summaryMemorizedText" class="text-base sm:text-lg font-extrabold text-white">0 / 34</p>
         </div>
         <div class="bg-[#0b1120] rounded-xl border border-slate-800/80 px-4 py-3 text-center">
           <p class="text-[11px] font-semibold text-slate-400 mb-1">마스터한 카드 (플래시카드)</p>
-          <p id="summaryMasteredText" class="text-base sm:text-lg font-extrabold text-white">0 / 0</p>
+          <p id="summaryMasteredText" class="text-base sm:text-lg font-extrabold text-white">0 / 34</p>
         </div>
         <div class="bg-[#0b1120] rounded-xl border border-slate-800/80 px-4 py-3 text-center">
           <p class="text-[11px] font-semibold text-slate-400 mb-1">연결된 표 이미지 (GitHub)</p>
-          <p id="summaryImagesText" class="text-base sm:text-lg font-extrabold text-white">0개 경로</p>
+          <p id="summaryImagesText" class="text-base sm:text-lg font-extrabold text-white">4개 경로</p>
         </div>
       </div>
     </section>
@@ -233,7 +232,7 @@
         </button>
       </div>
 
-      <!-- 파일 단위 주제 카드 그리드 -->
+      <!-- 파일 단위 주제 카드 그리드 (새 파일 추가 시 옆으로 자동 배치) -->
       <div id="topicGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5"></div>
     </section>
 
@@ -272,15 +271,15 @@
         <span>📌 선택된 주제:</span>
         <strong id="activeTopicLabel" class="text-white">소화기구 (2.1.1)</strong>
       </div>
-      <button id="clearTopicFilterBtn" type="button" class="text-rose-300 hover:text-white font-bold underline">
-        전체 조항 보기
+      <button id="clearTopicFilterBtn" type="button" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-rose-200 hover:text-white border border-slate-700 font-bold transition">
+        ← 목록으로 돌아가기
       </button>
     </div>
 
     <!-- ==========================================
          MODE 1: CLOZE (빈칸 넣기)
     =========================================== -->
-    <section id="clozeSection">
+    <section id="clozeSection" class="hidden">
       <!-- Cloze Action Bar -->
       <div class="flex flex-wrap items-center justify-between gap-2 mb-4 bg-[#111827] p-3 rounded-2xl border border-slate-800">
         <div class="text-xs text-slate-400">
@@ -309,9 +308,9 @@
       <!-- Progress & Shuffle -->
       <div class="flex flex-wrap items-center justify-between gap-3 mb-4 bg-[#111827] p-3 rounded-2xl border border-slate-800">
         <div class="flex items-center gap-3 flex-1 min-w-[200px]">
-          <span id="fcProgressText" class="text-xs font-extrabold text-rose-400 whitespace-nowrap">0 / 0</span>
+          <span id="fcProgressText" class="text-xs font-extrabold text-rose-400 whitespace-nowrap">1 / 34</span>
           <div class="flex-1 h-2 bg-slate-800 rounded-full overflow-hidden">
-            <div id="fcProgressBar" class="h-full bg-gradient-to-r from-rose-500 to-orange-500 rounded-full transition-all duration-300" style="width: 0%"></div>
+            <div id="fcProgressBar" class="h-full bg-gradient-to-r from-rose-500 to-orange-500 rounded-full transition-all duration-300" style="width: 5%"></div>
           </div>
         </div>
         <div class="flex items-center gap-2">
@@ -358,7 +357,7 @@
               </span>
               <span class="text-[11px] text-slate-500">다시 탭하면 앞면</span>
             </div>
-            <div id="fcBackContent" class="text-sm sm:text-base leading-relaxed text-slate-100 flex-1 whitespace-pre-line"></div>
+            <div id="fcBackContent" class="text-sm sm:text-base leading-relaxed text-slate-100 flex-1"></div>
             <div id="fcBackImageSlot" class="mt-4"></div>
           </div>
         </div>
@@ -379,12 +378,15 @@
     </section>
   </main>
 
+  <!-- Hidden File Input for Image Upload -->
+  <input id="globalImageInput" type="file" accept="image/*" class="hidden" />
+
   <!-- Custom Reset Confirmation Modal (No native confirm()) -->
   <div id="resetModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
     <div class="bg-[#111827] border border-slate-700 rounded-2xl max-w-sm w-full p-6 shadow-2xl">
       <h3 class="text-base font-extrabold text-white mb-2">학습 진도율 초기화</h3>
       <p class="text-xs sm:text-sm text-slate-400 leading-relaxed mb-5">
-        저장된 <strong class="text-slate-200">암기 완료 기준</strong>과 <strong class="text-slate-200">마스터한 카드</strong> 체크 기록을 모두 초기화할까요? (시험일은 유지됩니다.)
+        클라우드에 저장된 <strong class="text-slate-200">암기 완료 기준</strong>과 <strong class="text-slate-200">마스터한 카드</strong> 체크 기록을 모두 초기화할까요? (업로드된 표 이미지와 시험일은 유지됩니다.)
       </p>
       <div class="flex items-center justify-end gap-2">
         <button id="cancelResetBtn" type="button" class="px-4 py-2 rounded-xl text-xs font-bold bg-slate-800 hover:bg-slate-700 text-slate-300 transition">
@@ -407,7 +409,7 @@
         </button>
       </div>
       <div class="p-2 overflow-auto flex items-center justify-center bg-[#0b1120] flex-1">
-        <img id="lightboxImg" src="" alt="확대 이미지" class="max-w-full max-h-[78vh] object-contain rounded-lg" onerror="this.alt='이미지 파일을 찾을 수 없습니다 (GitHub images 폴더 확인)'" />
+        <img id="lightboxImg" src="" alt="확대 이미지" class="max-w-full max-h-[78vh] object-contain rounded-lg" />
       </div>
     </div>
   </div>
@@ -473,10 +475,10 @@
 
     import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
     import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-    import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+    import { getFirestore, doc, setDoc, deleteDoc, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
     /* =====================================================================
-       1. 문서(파일) 단위 주제 정의
+       1. 문서(파일) 단위 주제 정의 - 향후 새 파일 추가 시 여기에 항목 추가
        ===================================================================== */
     const TOPICS = [
       {
@@ -526,7 +528,7 @@
     ];
 
     /* =====================================================================
-       2. NFTC 101 · 102 · 103 · 103A 데이터 (원문 무누락 유지)
+       2. NFTC 101 데이터 (제0조 일반사항 제외, 제2조 기술기준 전 조항 무누락)
        ===================================================================== */
     const NFTC_DATA = [
       // 2.1.1 소화기구 (9개)
@@ -782,6 +784,7 @@
       // =====================================================================
       // NFTC 102 옥내소화전설비의 화재안전기술기준 (제2조 기술기준 전 조항 무누락)
       // =====================================================================
+      // 2.1 수원
       {
         id: '102-2.1.1',
         topic: 'nftc_102',
@@ -873,6 +876,7 @@
         title: '수조 설치기준 (8) 배관 표지',
         text: '수조 설치기준 8) 소화설비용 펌프의 흡수배관 또는 소화설비의 수직배관과 수조의 접속부분에는 "{{옥내소화전소화설비용 배관}}"이라고 표시한 표지를 할 것. 다만, 수조와 가까운 장소에 소화설비용 펌프가 설치되고 해당 펌프에 2.2.1.15에 따른 표지를 설치한 때에는 그렇지 않다.'
       },
+      // 2.2 가압송수장치
       {
         id: '102-2.2.1',
         topic: 'nftc_102',
@@ -1020,6 +1024,7 @@
         title: '가압수조 설치 기준',
         text: '가압수조를 이용한 가압송수장치는 다음의 기준에 따라 설치해야 한다.\n2.2.4.1 가압수조의 압력은 2.2.1.3에 따른 방수압 및 방수량을 {{20분 이상}} 유지되도록 할 것\n2.2.4.2 가압수조 및 가압원은 「건축법 시행령」 제46조에 따른 {{방화구획}} 된 장소에 설치할 것\n2.2.4.3 가압수조를 이용한 가압송수장치는 소방청장이 정하여 고시한 「가압수조식가압송수장치의 성능인증 및 제품검사의 기술기준」에 적합한 것으로 설치할 것'
       },
+      // 2.3 배관 등
       {
         id: '102-2.3.1',
         topic: 'nftc_102',
@@ -1111,6 +1116,7 @@
         title: '확관형 분기배관 기준',
         text: '{{확관형 분기배관}}을 사용할 경우에는 소방청장이 정하여 고시한 「분기배관의 성능인증 및 제품검사의 기술기준」에 적합한 것으로 설치해야 한다.'
       },
+      // 2.4 함 및 방수구 등
       {
         id: '102-2.4.1',
         topic: 'nftc_102',
@@ -1146,6 +1152,7 @@
         title: '사용요령 표지판 부착',
         text: '옥내소화전설비의 함에는 함 가까이 보기 쉬운 곳에 그 사용요령을 기재한 표지판을 붙여야 하며, 표지판을 함의 문에 붙이는 경우에는 문의 {{내부 및 외부 모두}}에 붙여야 한다. 이 경우, 사용요령은 {{외국어와 시각적인 그림}}을 포함하여 작성해야 한다.'
       },
+      // 2.5 전원
       {
         id: '102-2.5.1',
         topic: 'nftc_102',
@@ -1167,6 +1174,7 @@
         title: '비상전원 종류 및 설치 기준',
         text: '2.5.2에 따른 비상전원은 {{자가발전설비, 축전지설비}}(내연기관에 따른 펌프를 사용하는 경우에는 내연기관의 기동 및 제어용 축전지를 말한다) 또는 {{전기저장장치}}(외부 전기에너지를 저장해 두었다가 필요한 때 전기를 공급하는 장치)로서 다음의 기준에 따라 설치해야 한다.\n2.5.3.1 점검에 편리하고 화재 및 침수 등의 재해로 인한 피해를 받을 우려가 없는 곳에 설치할 것\n2.5.3.2 옥내소화전설비를 유효하게 {{20분 이상}} 작동할 수 있어야 할 것\n2.5.3.3 상용전원으로부터 전력의 공급이 중단된 때에는 {{자동}}으로 비상전원으로부터 전력을 공급받을 수 있도록 할 것\n2.5.3.4 비상전원(내연기관의 기동 및 제어용 축전기를 제외한다)의 설치장소는 다른 장소와 {{방화구획}} 할 것. 이 경우 그 장소에는 비상전원의 공급에 필요한 기구나 설비 외의 것(열병합발전설비에 필요한 기구나 설비는 제외한다)을 두어서는 안 된다.\n2.5.3.5 비상전원을 실내에 설치하는 때에는 그 실내에 {{비상조명등}}을 설치할 것'
       },
+      // 2.6 제어반
       {
         id: '102-2.6.1',
         topic: 'nftc_102',
@@ -1195,6 +1203,7 @@
         title: '동력제어반 설치 기준',
         text: '2.6.4.1 앞면은 {{적색}}으로 하고 "{{옥내소화전소화설비용 동력제어반}}"이라고 표시한 표지를 설치할 것\n2.6.4.2 외함은 두께 {{1.5 ㎜ 이상}}의 강판 또는 이와 동등 이상의 강도 및 내열성능이 있는 것으로 할 것\n2.6.4.3 그 밖의 동력제어반의 설치에 관하여는 2.6.3.1 및 2.6.3.2의 기준을 준용할 것'
       },
+      // 2.7 배선 등
       {
         id: '102-2.7.1',
         topic: 'nftc_102',
@@ -1234,6 +1243,7 @@
         title: '전기배선 양단 및 접속단자 표지',
         text: '2.7.4.1 단자에는 "{{옥내소화전설비단자}}"라고 표시한 표지를 부착할 것\n2.7.4.2 소화설비용 전기배선의 {{양단}}에는 다른 배선과 식별이 용이하도록 표시할 것'
       },
+      // 2.8 방수구의 설치제외
       {
         id: '102-2.8.1',
         topic: 'nftc_102',
@@ -1241,6 +1251,7 @@
         title: '옥내소화전 방수구 설치제외 장소',
         text: '{{불연재료}}로 된 특정소방대상물 또는 그 부분으로서 다음의 어느 하나에 해당하는 곳에는 옥내소화전 방수구를 설치하지 않을 수 있다.\n2.8.1.1 냉장창고 중 온도가 {{영하}}인 냉장실 또는 냉동창고의 냉동실\n2.8.1.2 고온의 노가 설치된 장소 또는 {{물과 격렬하게 반응}}하는 물품의 저장 또는 취급 장소\n2.8.1.3 발전소·변전소 등으로서 {{전기시설}}이 설치된 장소\n2.8.1.4 식물원·수족관·목욕실·수영장({{관람석 부분}}을 제외한다) 또는 그 밖의 이와 비슷한 장소\n2.8.1.5 {{야외음악당·야외극장}} 또는 그 밖의 이와 비슷한 장소'
       },
+      // 2.9 수원 및 가압송수장치의 펌프 등의 겸용
       {
         id: '102-2.9.1',
         topic: 'nftc_102',
@@ -1270,8 +1281,9 @@
         text: '옥내소화전설비의 송수구를 스프링클러설비·간이스프링클러설비·화재조기진압용 스프링클러설비·물분무소화설비·포소화설비의 송수구와 겸용으로 설치하는 경우에는 {{스프링클러설비}}의 송수구 설치기준에 따르고, 연결송수관설비의 송수구와 겸용으로 설치하는 경우에는 {{연결송수관설비}}의 송수구 설치기준에 따르며, 연결살수설비의 송수구와 겸용으로 설치하는 경우에는 {{옥내소화전설비}}의 송수구 설치기준에 따르되 각각의 소화설비의 기능에 지장이 없도록 해야 한다. <개정 2026. 6. 29.>'
       },
       // =====================================================================
-      // NFTC 103 스프링클러설비의 화재안전기술기준
+      // NFTC 103 스프링클러설비의 화재안전기술기준 (제2조 기술기준 전 조항 무누락)
       // =====================================================================
+      // 2.1 수원
       {
         id: '103-2.1.1',
         topic: 'nftc_103',
@@ -1379,6 +1391,7 @@
         title: '수조 설치기준 (8) 배관 표지',
         text: '수조 설치기준 8) 소화설비용 펌프의 흡수배관 또는 소화설비의 수직배관과 수조의 접속부분에는 "{{스프링클러소화설비용 배관}}"이라고 표시한 표지를 할 것. 다만, 수조와 가까운 장소에 소화설비용 펌프가 설치되고 해당 펌프에 2.2.1.16에 따른 표지를 설치한 때에는 그렇지 않다.'
       },
+      // 2.2 가압송수장치
       {
         id: '103-2.2.1',
         topic: 'nftc_103',
@@ -1533,6 +1546,7 @@
         title: '가압수조 설치 기준',
         text: '가압수조를 이용한 가압송수장치는 다음의 기준에 따라 설치해야 한다.\n2.2.4.1 가압수조의 압력은 2.2.1.10 및 2.2.1.11에 따른 방수압 및 방수량을 {{20분 이상}} 유지되도록 할 것\n2.2.4.2 가압수조 및 가압원은 「건축법 시행령」 제46조에 따른 {{방화구획}} 된 장소에 설치할 것\n2.2.4.3 가압수조를 이용한 가압송수장치는 소방청장이 정하여 고시한 「가압수조식가압송수장치의 성능인증 및 제품검사의 기술기준」에 적합한 것으로 설치할 것'
       },
+      // 2.3 폐쇄형스프링클러설비의 방호구역 및 유수검지장치
       {
         id: '103-2.3.1.1',
         topic: 'nftc_103',
@@ -1582,6 +1596,7 @@
         title: '조기반응형 헤드 설치 시 설비 방식',
         text: '{{조기반응형 스프링클러헤드}}를 설치하는 경우에는 {{습식유수검지장치 또는 부압식스프링클러설비}}를 설치할 것'
       },
+      // 2.4 개방형스프링클러설비의 방수구역 및 일제개방밸브
       {
         id: '103-2.4.1',
         topic: 'nftc_103',
@@ -1589,6 +1604,7 @@
         title: '개방형스프링클러설비 방수구역 및 일제개방밸브',
         text: '2.4.1.1 하나의 방수구역은 {{2개 층}}에 미치지 않아야 한다.\n2.4.1.2 방수구역마다 {{일제개방밸브}}를 설치해야 한다.\n2.4.1.3 하나의 방수구역을 담당하는 헤드의 개수는 {{50개 이하}}로 할 것. 다만, 2개 이상의 방수구역으로 나눌 경우에는 하나의 방수구역을 담당하는 헤드의 개수는 {{25개 이상}}으로 해야 한다.\n2.4.1.4 일제개방밸브의 설치 위치는 2.3.1.4의 기준에 따르고, 표지는 "{{일제개방밸브실}}"이라고 표시해야 한다.'
       },
+      // 2.5 배관
       {
         id: '103-2.5.1',
         topic: 'nftc_103',
@@ -1731,6 +1747,7 @@
         title: '확관형 분기배관 기준',
         text: '{{확관형 분기배관}}을 사용할 경우에는 소방청장이 정하여 고시한 「분기배관의 성능인증 및 제품검사의 기술기준」에 적합한 것으로 설치해야 한다.'
       },
+      // 2.6 음향장치 및 기동장치
       {
         id: '103-2.6.1',
         topic: 'nftc_103',
@@ -1752,6 +1769,7 @@
         title: '준비작동식·일제개방밸브 작동 및 발신기',
         text: '2.6.3.1 담당구역 내의 화재감지기의 동작에 따라 개방 및 작동될 것\n2.6.3.2 화재감지회로는 {{교차회로방식}}으로 할 것(누설경보용 물/압축공기 충전·부압식, NFTC 203 2.4.1 단서 감지기 설치 시 제외)\n2.6.3.3 인근에서 {{수동기동(전기식 및 배수식)}}에 따라서도 개방·작동될 수 있도록 할 것\n2.6.3.5 발신기: 조작 쉬운 장소, 스위치 바닥으로부터 {{0.8 m 이상 1.5 m 이하}}, 수평거리 {{25 m 이하}}(복도/별도실 보행거리 40 m 이상 추가 설치), 표시등 부착면 {{15° 이상}} 범위에서 {{10 m 이내}} 식별 가능한 적색등'
       },
+      // 2.7 헤드
       {
         id: '103-2.7.1',
         topic: 'nftc_103',
@@ -1861,6 +1879,7 @@
         tableId: 'table_103_2_7_8',
         tableTitle: '표 2.7.8 보의 수평거리에 따른 스프링클러헤드의 수직거리'
       },
+      // 2.8 송수구
       {
         id: '103-2.8.1',
         topic: 'nftc_103',
@@ -1868,6 +1887,7 @@
         title: '송수구 설치 기준 (2.8.1.1 ~ 2.8.1.9)',
         text: '2.8.1.1 소방차가 쉽게 접근할 수 있고 잘 보이는 장소에 설치\n2.8.1.2 연결배관 개폐밸브 설치 시 옥외 또는 기계실 등 확인·조작 쉬운 장소에 설치\n2.8.1.3 구경 {{65 ㎜}}의 {{쌍구형}}으로 할 것\n2.8.1.4 표지: 송수압력범위 및 "{{스프링클러 송수구}}" <개정 2026. 6. 29.>\n2.8.1.5 전기적 신호로만 개방되는 유수검지장치(일제개방밸브)의 송수구는 방호구역(방수구역)마다 2차측에 연결\n2.8.1.6 폐쇄형헤드 설비 송수구는 하나의 층 바닥면적 {{3,000 ㎡}}를 넘을 때마다 1개 이상(최대 {{5개}})\n2.8.1.7 지면으로부터 높이 {{0.5 m 이상 1 m 이하}}\n2.8.1.8 {{자동배수밸브}}(직경 {{5 ㎜}}의 배수공) 및 {{체크밸브}}\n2.8.1.9 이물질 방지용 {{마개}}'
       },
+      // 2.9 전원
       {
         id: '103-2.9.1',
         topic: 'nftc_103',
@@ -1889,6 +1909,7 @@
         title: '비상전원 설치 기준 및 자가발전설비 종류 (2.9.3.1 ~ 2.9.3.9)',
         text: '2.9.3.2 스프링클러설비를 유효하게 {{20분 이상}} 작동할 수 있어야 할 것\n2.9.3.3 상용전원 중단 시 {{자동}}으로 비상전원 공급\n2.9.3.4 다른 장소와 {{방화구획}}\n2.9.3.5 실내 설치 시 {{비상조명등}}\n2.9.3.6 옥내 비상전원실에 옥외 직접 통하는 충분한 용량의 {{급배기설비}}\n2.9.3.8.1 소방전용 발전기: 소방부하용량 기준\n2.9.3.8.2 소방부하 겸용 발전기: 소방부하+비상부하 합산\n2.9.3.8.3 {{소방전원 보존형 발전기}}: 소방부하 전원용량 기준'
       },
+      // 2.10 제어반
       {
         id: '103-2.10',
         topic: 'nftc_103',
@@ -1896,6 +1917,7 @@
         title: '감시제어반 및 동력제어반 (2.10.1 ~ 2.10.5)',
         text: '2.10.1 구분 원칙(제외: 7층 이상 연면적 2,000㎡ 이상 및 지하층 3,000㎡ 이상 미해당, 내연기관, 고가수조, 가압수조)\n2.10.3.3.1 방화구획, 망입유리 두께 {{7 ㎜ 이상}}(접합 {{16.3 ㎜}}, 복층 {{28 ㎜}}) {{4 ㎡ 미만}}\n2.10.3.3.2 피난층 또는 지하 1층(특별피난계단 보행거리 {{5 m 이내}}, 아파트 관리동/경비실 예외)\n2.10.4.1 동력제어반 앞면 {{적색}}, 표지 "{{스프링클러소화설비용 동력제어반}}"\n2.10.4.2 외함 두께 {{1.5 ㎜ 이상}} 강판\n2.10.5 소방전원 보존형 발전기 제어장치: 표기, 동시공급 표시, 정격용량 초과 시 비상부하 자동 차단 및 소방부하만 공급 표시'
       },
+      // 2.11 배선 등
       {
         id: '103-2.11',
         topic: 'nftc_103',
@@ -1903,6 +1925,7 @@
         title: '내화배선·내열배선 및 표지 (2.11.1 ~ 2.11.4)',
         text: '2.11.1.1 비상전원~동력제어반/가압송수장치: {{내화배선}}\n2.11.1.2 상용전원~동력제어반, 감시·조작·표시등회로: {{내화배선 또는 내열배선}}\n2.11.2 전선 종류 및 설치방법은 「옥내소화전설비(NFTC 102)」 2.7.2의 표 2.7.2(1) 및 표 2.7.2(2) 기준에 따름\n2.11.3 과전류차단기/개폐기 표지: "{{스프링클러소화설비용 과전류차단기 또는 개폐기}}"\n2.11.4.1 단자 표지: "{{스프링클러소화설비 단자}}"'
       },
+      // 2.12 헤드의 설치제외
       {
         id: '103-2.12.1',
         topic: 'nftc_103',
@@ -1915,39 +1938,20 @@
         topic: 'nftc_103',
         category: '2.12 헤드의 설치제외',
         title: '드렌처설비 설치 기준 (2.12.2.1 ~ 2.12.2.5)',
-        text: '2.12.2.1 드렌처헤드는 개구부 위 측에 {{2.5 m 이내마다}} 1개 설치할 것\n2.12.2.2 제어밸브(일제개방밸브·개폐표시형밸브 및 수동조작부를 합한 것을 말한다. 이하 같다)는 특정소방대상물 층마다에 바닥 면으로부터 {{0.8 m 이상 1.5 m 이하}}의 위치에 설치할 것\n2.12.2.3 수원의 수량은 드렌처헤드가 가장 많이 설치된 제어밸브의 드렌처헤드의 설치개수에 {{1.6 ㎥}}를 곱하여 얻은 수치 이상이 되도록 할 것\n2.12.2.4 드렌처설비는 드렌처헤드가 가장 많이 설치된 제어밸브에 설치된 드렌처헤드를 동시에 사용하는 경우에 각각의 헤드선단에 방수압력이 {{0.1 ㎫ 이상}}, 방수량이 {{80 L/min 이상}}이 되도록 할 것\n2.12.2.5 수원에 연결하는 가압송수장치는 점검이 쉽고 화재 등의 재해로 인한 피해우려가 없는 장소에 설치할 것'
+        text: '2.12.2.1 드렌처헤드는 개구부 위 측에 {{2.5 m 이내마다}} 1개 설치\n2.12.2.2 제어밸브는 층마다 바닥으로부터 {{0.8 m 이상 1.5 m 이하}} 위치\n2.12.2.3 수원의 수량은 드렌처헤드 설치개수에 {{1.6 ㎥}} 곱한 수치 이상\n2.12.2.4 헤드선단 방수압력 {{0.1 ㎫ 이상}}, 방수량 {{80 L/min 이상}}\n2.12.2.5 가압송수장치는 점검 쉽고 화재 등 피해우려 없는 장소 설치'
       },
+      // 2.13 수원 및 가압송수장치의 펌프 등의 겸용
       {
-        id: '103-2.13.1',
+        id: '103-2.13',
         topic: 'nftc_103',
-        category: '2.13 수원 및 가압송수장치의 펌프 등의 겸용',
-        title: '수원의 겸용 시 저수량',
-        text: '스프링클러설비의 수원을 옥내소화전설비·간이스프링클러설비·화재조기진압용 스프링클러설비·물분무소화설비·포소화설비 및 옥외소화전설비의 수원을 겸용하여 설치하는 경우의 저수량은 각 소화설비에 필요한 저수량을 {{합한 양 이상}}이 되도록 해야 한다. 다만, 이들 소화설비 중 고정식 소화설비(펌프·배관과 소화수 또는 소화약제를 최종 방출하는 방출구가 고정된 설비를 말한다. 이하 같다)가 {{2 이상}} 설치되어 있고, 그 소화설비가 설치된 부분이 {{방화벽과 방화문}}으로 구획되어 있는 경우에는 각 고정식 소화설비에 필요한 저수량 중 {{최대의 것 이상}}으로 할 수 있다.'
-      },
-      {
-        id: '103-2.13.2',
-        topic: 'nftc_103',
-        category: '2.13 수원 및 가압송수장치의 펌프 등의 겸용',
-        title: '펌프의 겸용 시 토출량',
-        text: '스프링클러설비의 가압송수장치로 사용하는 펌프를 옥내소화전설비·간이스프링클러설비·화재조기진압용 스프링클러설비·물분무소화설비·포소화설비 및 옥외소화전설비의 가압송수장치와 겸용하여 설치하는 경우의 펌프의 토출량은 각 소화설비에 해당하는 토출량을 {{합한 양 이상}}이 되도록 해야 한다. 다만, 이들 소화설비 중 고정식 소화설비가 {{2 이상}} 설치되어 있고, 그 소화설비가 설치된 부분이 {{방화벽과 방화문}}으로 구획되어 있으며 각 소화설비에 지장이 없는 경우에는 펌프의 토출량 중 {{최대의 것 이상}}으로 할 수 있다.'
-      },
-      {
-        id: '103-2.13.3',
-        topic: 'nftc_103',
-        category: '2.13 수원 및 가압송수장치의 펌프 등의 겸용',
-        title: '일반급수용 가압송수장치와 토출측 배관 상호 연결',
-        text: '옥내소화전설비·스프링클러설비·간이스프링클러설비·화재조기진압용 스프링클러설비·물분무소화설비·포소화설비 및 옥외소화전설비의 가압송수장치에 있어서 각 토출측 배관과 일반급수용의 가압송수장치의 토출측 배관을 상호 연결하여 화재 시 사용할 수 있다. 이 경우 연결배관에는 {{개폐표시형밸브}}를 설치해야 하며, 각 소화설비의 성능에 지장이 없도록 해야 한다.'
-      },
-      {
-        id: '103-2.13.4',
-        topic: 'nftc_103',
-        category: '2.13 수원 및 가압송수장치의 펌프 등의 겸용',
-        title: '송수구의 겸용 기준',
-        text: '스프링클러설비의 송수구를 옥내소화전설비·간이스프링클러설비·화재조기진압용 스프링클러설비·물분무소화설비·포소화설비 또는 연결살수설비의 송수구와 겸용으로 설치하는 경우에는 {{스프링클러설비}}의 송수구의 설치기준에 따르되 각각의 소화설비의 기능에 지장이 없도록 해야 한다.'
+        category: '2.13 수원 및 펌프 등의 겸용',
+        title: '수원·펌프·송수구 겸용 기준 (2.13.1 ~ 2.13.4)',
+        text: '2.13.1 겸용 시 저수량은 각 소화설비 저수량을 {{합한 양 이상}}(고정식 소화설비 {{2 이상}} + {{방화벽과 방화문}} 구획 시 {{최대의 것 이상}})\n2.13.2 겸용 시 펌프 토출량은 합한 양 이상(조건 충족 시 {{최대의 것 이상}})\n2.13.3 일반급수용과 토출측 배관 상호 연결 시 {{개폐표시형밸브}} 설치\n2.13.4 송수구 겸용 시 {{스프링클러설비}}의 송수구 설치기준에 따름'
       },
       // =====================================================================
-      // NFTC 103A 간이스프링클러설비의 화재안전기술기준
+      // NFTC 103A 간이스프링클러설비의 화재안전기술기준 (제2조 기술기준 전 조항 무누락)
       // =====================================================================
+      // 2.1 수원
       {
         id: '103A-2.1.1',
         topic: 'nftc_103a',
@@ -1976,6 +1980,7 @@
         title: '간이스프링클러설비용 수조 설치 기준',
         text: '2.1.4.1 {{점검에 편리한 곳}}에 설치할 것\n2.1.4.2 {{동결방지조치}}를 하거나 동결의 우려가 없는 장소에 설치할 것\n2.1.4.3 수조의 외측에 {{수위계}}를 설치할 것. 다만, 구조상 불가피한 경우에는 수조의 {{맨홀}} 등을 통하여 수조 안의 물의 양을 쉽게 확인할 수 있도록 해야 한다.\n2.1.4.4 수조의 상단이 바닥보다 높은 때에는 수조의 외측에 {{고정식 사다리}}를 설치할 것\n2.1.4.5 수조가 실내에 설치된 때에는 그 실내에 {{조명설비}}를 설치할 것\n2.1.4.6 수조의 밑 부분에는 청소용 {{배수밸브 또는 배수관}}을 설치할 것\n2.1.4.7 수조 외측의 보기 쉬운 곳에 "{{간이스프링클러설비용 수조}}"라고 표시한 표지를 할 것. 이 경우 그 수조를 다른 설비와 겸용하는 때에는 그 겸용되는 설비의 이름을 표시한 표지를 함께 해야 한다.\n2.1.4.8 소화설비용 펌프의 흡수배관 또는 소화설비의 수직배관과 수조의 접속부분에는 "{{간이스프링클러설비용 배관}}"이라고 표시한 표지를 할 것. 다만, 수조와 가까운 장소에 소화설비용 펌프가 설치되고 해당 펌프에 2.2.2.11에 따른 표지를 설치한 때에는 그렇지 않다.'
       },
+      // 2.2 가압송수장치
       {
         id: '103A-2.2.1',
         topic: 'nftc_103a',
@@ -2011,6 +2016,7 @@
         title: '가압수조·캐비닛형 및 설치 제한 (2.2.5 ~ 2.2.7)',
         text: '2.2.5.1 가압수조의 압력은 간이헤드 2개를 동시에 개방할 때 적정방수량 및 방수압이 {{10분}}[영 별표 4 제1호마목2)가) 또는 6)과 8)에 해당하는 경우에는 5개의 간이헤드에서 최소 {{20분}}] 이상 유지되도록 할 것\n2.2.5.2 가압수조를 이용한 가압송수장치는 소방청장이 정하여 고시한 「가압수조식가압송수장치의 성능인증 및 제품검사의 기술기준」에 적합한 것으로 설치할 것\n2.2.6 캐비닛형 간이스프링클러설비를 사용할 경우 소방청장이 정하여 고시한 「캐비닛형 간이스프링클러설비의 성능인증 및 제품검사의 기술기준」에 적합한 것으로 설치해야 한다.\n2.2.7 영 별표 4 제1호마목2)가) 또는 6)과 8)에 해당하는 특정소방대상물의 경우에는 {{상수도직결형 및 캐비닛형}} 간이스프링클러설비를 제외한 가압송수장치를 설치해야 한다.'
       },
+      // 2.3 방호구역 및 유수검지장치
       {
         id: '103A-2.3.1',
         topic: 'nftc_103a',
@@ -2018,6 +2024,7 @@
         title: '간이스프링클러설비 방호구역 및 유수검지장치 (2.3.1.1 ~ 2.3.1.7)',
         text: '2.3.1.1 하나의 방호구역의 바닥면적은 {{1,000 ㎡}}를 초과하지 않을 것\n2.3.1.2 하나의 방호구역에는 {{1개 이상}}의 유수검지장치를 설치하되, 화재 시 접근이 쉽고 점검하기 편리한 장소에 설치할 것\n2.3.1.3 하나의 방호구역은 {{2개 층}}에 미치지 않도록 할 것. 다만, 1개 층에 설치되는 간이헤드의 수가 {{10개 이하}}인 경우에는 {{3개 층 이내}}로 할 수 있다.\n2.3.1.4 유수검지장치는 실내에 설치하거나 보호용 철망 등으로 구획하여 바닥으로부터 {{0.8 m 이상 1.5 m 이하}}의 위치에 설치하되, 그 실 등에는 가로 {{0.5 m 이상}} 세로 {{1 m 이상}}의 개구부로서 그 개구부에는 출입문을 설치하고 그 출입문 상단에 "{{유수검지장치실}}"이라고 표시한 표지를 설치할 것. 다만, 기계실(공조용기계실 포함)안에 설치하는 경우에는 기계실 출입문 상단에 표지 설치 가능\n2.3.1.5 간이헤드에 공급되는 물은 {{유수검지장치}}를 지나도록 할 것. 다만, 송수구를 통하여 공급되는 물은 그렇지 않다.\n2.3.1.6 자연낙차에 따른 압력수가 흐르는 배관 상에 설치된 유수검지장치는 화재 시 물의 흐름을 검지할 수 있는 최소한의 압력이 얻어질 수 있도록 수조의 하단으로부터 낙차를 두어 설치할 것\n2.3.1.7 부설된 주차장부분(영 별표 4 제1호바목에 해당하지 않는 부분에 한한다)에는 {{습식 외의 방식}}으로 해야 한다. 다만, 동결의 우려가 없거나 동결을 방지할 수 있는 구조 또는 장치가 된 곳은 그렇지 않다.'
       },
+      // 2.4 제어반
       {
         id: '103A-2.4.1',
         topic: 'nftc_103a',
@@ -2025,6 +2032,7 @@
         title: '제어반 설치 기준',
         text: '2.4.1 간이스프링클러설비에는 다음의 어느 하나의 기준에 따른 제어반을 설치해야 한다. 다만, {{캐비닛형 간이스프링클러설비}}의 경우에는 그렇지 않다.\n2.4.1.1 상수도 직결형의 경우에는 급수배관에 설치되어 급수를 차단할 수 있는 개폐밸브(2.5.16.1.2의 급수차단장치를 포함한다) 및 유수검지장치의 작동상태를 확인할 수 있어야 하며, {{예비전원}}이 확보되고 예비전원의 적합여부를 시험할 수 있어야 할 것\n2.4.1.2 상수도 직결형을 제외한 방식의 것에 있어서는 「스프링클러설비의 화재안전기술기준(NFTC 103)」의 {{2.10(제어반)}}을 준용할 것'
       },
+      // 2.5 배관 및 밸브
       {
         id: '103A-2.5.1',
         topic: 'nftc_103a',
@@ -2062,6 +2070,7 @@
         title: '배관 및 밸브의 설치 순서·식별·분기배관 (2.5.16 ~ 2.5.18)',
         text: '2.5.16.1.1 상수도직결형: {{수도용계량기, 급수차단장치, 개폐표시형밸브, 체크밸브, 압력계, 유수검지장치, 2개의 시험밸브}}\n2.5.16.1.2 간이스프링클러설비 이외의 배관에는 화재 시 배관을 차단할 수 있는 급수차단장치 설치\n2.5.16.2 펌프 등 가압송수장치: {{수원, 연성계/진공계, 펌프/압력수조, 압력계, 체크밸브, 성능시험배관, 개폐표시형밸브, 유수검지장치, 시험밸브}}\n2.5.16.3 가압수조: {{수원, 가압수조, 압력계, 체크밸브, 성능시험배관, 개폐표시형밸브, 유수검지장치, 2개의 시험밸브}}\n2.5.16.4 캐비닛형: {{수원, 연성계/진공계, 펌프/압력수조, 압력계, 체크밸브, 개폐표시형밸브, 2개의 시험밸브}}\n2.5.17 배관 식별: {{KS A 0503}} 또는 {{적색}}\n2.5.18 확관형 분기배관: 「분기배관의 성능인증 및 제품검사의 기술기준」 적합'
       },
+      // 2.6 간이헤드
       {
         id: '103A-2.6.1',
         topic: 'nftc_103a',
@@ -2085,6 +2094,7 @@
         title: '차폐판·설치 제외·주차장 헤드 (2.6.1.7 ~ 2.6.1.9)',
         text: '2.6.1.7 상향식간이헤드 아래에 설치되는 하향식간이헤드에는 상향식간이헤드의 방출수를 차단할 수 있는 유효한 {{차폐판}}을 설치할 것\n2.6.1.8 간이헤드 설치 제외에 관한 사항은 「스프링클러설비의 화재안전기술기준(NFTC 103)」 {{2.12.1}}을 준용한다.\n2.6.1.9 2.3.1.7에 따른 주차장에는 {{표준반응형스프링클러헤드}}를 설치해야 하며 설치기준은 「스프링클러설비의 화재안전기술기준(NFTC 103)」 2.7(헤드)을 준용한다.'
       },
+      // 2.7 음향장치 및 기동장치
       {
         id: '103A-2.7',
         topic: 'nftc_103a',
@@ -2092,6 +2102,7 @@
         title: '음향장치·기동장치 및 배선 (2.7.1 ~ 2.7.4)',
         text: '2.7.1.1 습식유수검지장치: 간이헤드 개방 시 유수검지장치 화재신호 발신 → 음향장치 경보\n2.7.1.2 음향장치 수평거리: 담당구역 각 부분으로부터 {{25 m 이하}}\n2.7.1.3 경종 또는 사이렌(전자식 사이렌 포함)\n2.7.1.4 주음향장치는 수신기 내부 또는 직근 설치\n2.7.1.5 11층(공동주택 16층) 이상: 2층 이상(발화층+직상4층), 1층(발화층+직상4층+지하층), 지하층(발화층+직상층+기타지하층)\n2.7.1.6 정격전압 {{80 %}}에서 음향, 중심 {{1 m}} 위치에서 {{90 dB 이상}}\n2.7.2.1 습식유수검지장치 설비 펌프 작동: 유수검지장치 발신이나 {{기동용수압개폐장치}} 또는 혼용\n2.7.2.2 준비작동식유수검지장치 설비 펌프 작동: 화재감지기의 화재감지나 {{기동용수압개폐장치}} 또는 혼용\n2.7.3 준비작동식유수검지장치 작동기준은 NFTC 103 {{2.6.3}} 준용\n2.7.4 배선(감지기 상호간 배선 제외): {{내화배선 또는 내열배선}}(NFTC 102 표 2.7.2(1)/(2) 준용)'
       },
+      // 2.8 송수구
       {
         id: '103A-2.8',
         topic: 'nftc_103a',
@@ -2099,6 +2110,7 @@
         title: '송수구 설치 기준 (2.8.1.1 ~ 2.8.1.6)',
         text: '2.8.1 소방차 송수구 설치(단, 다중이용업소 상수도직결형·캐비닛형은 제외 가능, 건축물 전체가 하나의 영업장인 경우는 설치)\n2.8.1.1 소방차가 쉽게 접근할 수 있고 잘 보이는 장소\n2.8.1.2 연결배관 개폐밸브 설치 시 옥외 또는 기계실 등 확인·조작 쉬운 장소\n2.8.1.3 구경 {{65 ㎜}}의 {{쌍구형 또는 단구형}}, 송수배관 안지름 {{40 ㎜ 이상}}\n2.8.1.4 지면으로부터 높이 {{0.5 m 이상 1 m 이하}}\n2.8.1.5 {{자동배수밸브}}(직경 {{5 ㎜}}의 배수공) 및 {{체크밸브}}\n2.8.1.6 이물질 방지용 {{마개}}'
       },
+      // 2.9 비상전원
       {
         id: '103A-2.9',
         topic: 'nftc_103a',
@@ -2106,6 +2118,7 @@
         title: '비상전원 설치 기준 (2.9.1)',
         text: '2.9.1 비상전원 또는 「소방시설용 비상전원수전설비의 화재안전기술기준(NFTC 602)」에 따른 비상전원수전설비 설치(무전원 작동 시 {{10분}}[영 별표 4 제1호마목2)가) 또는 6)과 8)은 {{20분}}] 이상 지속)\n2.9.1.1 유효하게 {{10분}}[2)가) 또는 6)과 8)은 {{20분}}] 이상 작동\n2.9.1.2 상용전원 중단 시 {{자동}}으로 비상전원 공급'
       },
+      // 2.10 수원 및 가압송수장치의 펌프 등의 겸용
       {
         id: '103A-2.10',
         topic: 'nftc_103a',
@@ -2113,6 +2126,7 @@
         title: '수원·펌프·배관·송수구 겸용 (2.10.1 ~ 2.10.4)',
         text: '2.10.1 수원 겸용: 각 소화설비 필요 저수량 {{합한 양 이상}}(고정식 2 이상·방화벽/방화문 구획 시 {{최대의 것 이상}})\n2.10.2 펌프 겸용: 각 소화설비 토출량 {{합한 양 이상}}(고정식 2 이상·방화벽/방화문 구획·지장 없음 시 {{최대의 것 이상}})\n2.10.3 일반급수용 가압송수장치와 토출측 배관 상호 연결: 연결배관에 {{개폐표시형밸브}} 설치\n2.10.4 송수구 겸용: {{스프링클러설비}}의 송수구 설치기준 따름'
       },
+      // 2.11 주택전용 간이스프링클러설비
       {
         id: '103A-2.11',
         topic: 'nftc_103a',
@@ -2121,8 +2135,7 @@
         text: '2.11.1.1 상수도에 직접 연결하는 방식으로 수도용 계량기 이후에서 분기하여 {{수도용 역류방지밸브, 개폐표시형밸브, 세대별 개폐밸브 및 간이헤드}}의 순으로 설치할 것. 이 경우 개폐표시형밸브와 세대별 개폐밸브는 그 설치위치를 쉽게 식별할 수 있는 표시를 해야 한다.\n2.11.1.2 방수압력과 방수량은 {{2.2.1}}에 따를 것\n2.11.1.3 배관은 2.5에 따라 설치할 것. 다만, 세대 내 배관은 2.5.2에 따른 {{소방용 합성수지배관}}으로 설치할 수 있다.\n2.11.1.4 간이헤드와 송수구는 {{2.6 및 2.8}}에 따라 설치할 것\n2.11.1.5 주택전용 간이스프링클러설비에는 {{가압송수장치, 유수검지장치, 제어반, 음향장치, 기동장치 및 비상전원}}은 적용하지 않을 수 있다.'
       }
     ];
-
-    // GitHub 저장소 정적 이미지 경로 매핑
+    // GitHub 저장소 정적 이미지 경로 매핑 (images/nftc101/, images/nftc102/, images/nftc103/, images/nftc103a/ 폴더에 파일 업로드)
     const GITHUB_BASE_URL = './images';
     const GITHUB_IMAGE_PATHS = {
       table_2_1_1_1: `${GITHUB_BASE_URL}/nftc101/table_2_1_1_1.png`,
@@ -2139,48 +2152,28 @@
       table_103a_2_6_1_6: `${GITHUB_BASE_URL}/nftc103a/table_103a_2_6_1_6.png`
     };
 
-    /* =====================================================================
-       3. 프로필 안전화 & 로컬/클라우드 동기화 (경로 통일 + 재구독 처리)
-       ===================================================================== */
     const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
     let db = null;
     let auth = null;
     let currentUser = null;
-    let unsubSettings = null;
-    let unsubProgress = null;
 
+    // 개인 아이디(프로필) 및 영구 누적 저장 관리
     const PROFILE_LIST_KEY = 'fire_master_active_profile';
+    let currentProfileId = localStorage.getItem(PROFILE_LIST_KEY) || '기본 사용자';
 
-    function sanitizeProfileId(raw) {
-      return (raw || '').trim().replace(/[\/\\#?[\]]/g, '_') || '기본 사용자';
+    function getLocalStorageKey() {
+      return `fire_master_progress_${currentProfileId}`;
     }
-
-    let currentProfileId = sanitizeProfileId(localStorage.getItem(PROFILE_LIST_KEY));
-
-    function getProfileStorageKey() {
-      return `fire_master_progress_${encodeURIComponent(currentProfileId)}`;
-    }
-
-    function getProfileDocRef(collectionName, prefix) {
-      const safeKey = encodeURIComponent(currentProfileId);
-      return doc(db, 'artifacts', appId, 'public', 'data', collectionName, `${prefix}_${safeKey}`);
-    }
-
-    let examDates = { d1: '', d2: '' };
-    let memorizedIds = new Set(); // 암기 완료 기준 (빈칸 넣기)
-    let masteredIds = new Set();  // 마스터한 카드 (플래시카드)
 
     function loadLocalState() {
       try {
-        const raw = localStorage.getItem(getProfileStorageKey());
+        const raw = localStorage.getItem(getLocalStorageKey());
         if (raw) {
           const parsed = JSON.parse(raw);
           memorizedIds = new Set(Array.isArray(parsed.memorizedIds) ? parsed.memorizedIds : []);
           masteredIds = new Set(Array.isArray(parsed.masteredIds) ? parsed.masteredIds : []);
           if (parsed.examDates) {
             examDates = { d1: parsed.examDates.d1 || '', d2: parsed.examDates.d2 || '' };
-          } else {
-            examDates = { d1: '', d2: '' };
           }
         } else {
           memorizedIds = new Set();
@@ -2197,7 +2190,7 @@
 
     function saveLocalState() {
       try {
-        localStorage.setItem(getProfileStorageKey(), JSON.stringify({
+        localStorage.setItem(getLocalStorageKey(), JSON.stringify({
           memorizedIds: Array.from(memorizedIds),
           masteredIds: Array.from(masteredIds),
           examDates,
@@ -2207,6 +2200,10 @@
         console.error('로컬 저장소 저장 오류:', e);
       }
     }
+
+    let examDates = { d1: '', d2: '' };
+    let memorizedIds = new Set(); // 암기 완료 기준 (빈칸 넣기)
+    let masteredIds = new Set();  // 마스터한 카드 (플래시카드)
 
     function setSyncStatus(state, text) {
       const badge = document.getElementById('syncStatusBadge');
@@ -2219,9 +2216,6 @@
       if (state === 'connected') {
         badge.classList.add('bg-emerald-950/60', 'text-emerald-300', 'border-emerald-800/80');
         dot.classList.add('bg-emerald-400');
-      } else if (state === 'local') {
-        badge.classList.add('bg-slate-800/80', 'text-slate-300', 'border-slate-700');
-        dot.classList.add('bg-sky-400');
       } else if (state === 'syncing') {
         badge.classList.add('bg-amber-950/60', 'text-amber-300', 'border-amber-800/80');
         dot.classList.add('bg-amber-400', 'animate-pulse');
@@ -2231,21 +2225,10 @@
       }
     }
 
-    function unsubscribeCloudData() {
-      if (typeof unsubSettings === 'function') {
-        unsubSettings();
-        unsubSettings = null;
-      }
-      if (typeof unsubProgress === 'function') {
-        unsubProgress();
-        unsubProgress = null;
-      }
-    }
-
     async function initFirebase() {
       try {
-        if (typeof __firebase_config === 'undefined' || !__firebase_config) {
-          setSyncStatus('local', '로컬 저장 모드');
+        if (typeof __firebase_config === 'undefined') {
+          setSyncStatus('error', '클라우드 설정 없음');
           return;
         }
         const firebaseConfig = JSON.parse(__firebase_config);
@@ -2263,32 +2246,30 @@
         }
 
         if (!currentUser) {
-          setSyncStatus('local', '로컬 저장 모드');
+          setSyncStatus('error', '인증 실패');
           return;
         }
 
         setSyncStatus('connected', '클라우드 연결됨');
         subscribeToCloudData();
       } catch (err) {
-        console.error('Firebase 초기화 오류 (로컬 모드로 전환):', err);
-        setSyncStatus('local', '로컬 저장 모드');
+        console.error('Firebase 초기화 오류:', err);
+        setSyncStatus('error', '연결 오류');
       }
     }
 
     function subscribeToCloudData() {
       if (!currentUser || !db) return;
-      unsubscribeCloudData();
 
-      // 1) 프로필별 시험일 D-Day 설정 실시간 구독
-      const settingsDoc = getProfileDocRef('nftc101_settings', 'examDates');
-      unsubSettings = onSnapshot(
+      // 1) 시험일 D-Day 설정 실시간 구독
+      const settingsDoc = doc(db, 'artifacts', appId, 'public', 'data', 'nftc101_settings', 'examDates');
+      onSnapshot(
         settingsDoc,
         (docSnap) => {
           if (docSnap.exists()) {
             const data = docSnap.data();
             examDates.d1 = data.d1 || '';
             examDates.d2 = data.d2 || '';
-            saveLocalState();
             updateDDayUI();
           }
         },
@@ -2297,20 +2278,18 @@
         }
       );
 
-      // 2) 프로필별 학습 진도율 실시간 구독
-      const progressDoc = getProfileDocRef('nftc101_progress', 'profile');
-      unsubProgress = onSnapshot(
+      // 2) 학습 진도율 실시간 구독 (암기 완료 기준 + 마스터한 카드)
+      const progressDoc = doc(db, 'artifacts', appId, 'public', 'data', 'nftc101_progress', 'status');
+      onSnapshot(
         progressDoc,
         (docSnap) => {
           if (docSnap.exists()) {
             const data = docSnap.data();
             memorizedIds = new Set(Array.isArray(data.memorizedIds) ? data.memorizedIds : []);
             masteredIds = new Set(Array.isArray(data.masteredIds) ? data.masteredIds : []);
-            saveLocalState();
             renderDashboard();
             renderTopicGrid();
-            renderClozeList();
-            renderFlashcard();
+            renderAll();
           }
         },
         (error) => {
@@ -2320,13 +2299,14 @@
     }
 
     async function saveProgressToCloud() {
+      // 초기화 버튼을 누르기 전까지 항상 브라우저에 영구 누적 저장
       saveLocalState();
       renderDashboard();
       renderTopicGrid();
       if (!currentUser || !db) return;
       try {
         setSyncStatus('syncing', '진도 저장 중...');
-        const docRef = getProfileDocRef('nftc101_progress', 'profile');
+        const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'nftc101_progress', `profile_${currentProfileId}`);
         await setDoc(docRef, {
           memorizedIds: Array.from(memorizedIds),
           masteredIds: Array.from(masteredIds),
@@ -2339,20 +2319,67 @@
       }
     }
 
+    function compressImageToDataUrl(file, maxWidth = 1400, quality = 0.78) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = (ev) => {
+          const img = new Image();
+          img.onload = () => {
+            const canvas = document.createElement('canvas');
+            let { width, height } = img;
+            if (width > maxWidth) {
+              height = Math.round((height * maxWidth) / width);
+              width = maxWidth;
+            }
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(img, 0, 0, width, height);
+            resolve(canvas.toDataURL('image/jpeg', quality));
+          };
+          img.onerror = reject;
+          img.src = ev.target.result;
+        };
+        reader.onerror = reject;
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function saveImageToCloud(tableId, dataUrl) {
+      if (!currentUser || !db) {
+        showToast('클라우드에 연결되지 않았습니다.');
+        return;
+      }
+      setSyncStatus('syncing', '업로드 중...');
+      const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'nftc101_images', tableId);
+      await setDoc(docRef, {
+        tableId,
+        dataUrl,
+        updatedAt: Date.now()
+      });
+      setSyncStatus('connected', '클라우드 동기화됨');
+    }
+
+    async function deleteImageFromCloud(tableId) {
+      if (!currentUser || !db) {
+        showToast('클라우드에 연결되지 않았습니다.');
+        return;
+      }
+      setSyncStatus('syncing', '삭제 중...');
+      const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'nftc101_images', tableId);
+      await deleteDoc(docRef);
+      setSyncStatus('connected', '클라우드 동기화됨');
+    }
+
     async function saveExamDatesToCloud(d1, d2) {
       examDates = { d1, d2 };
       saveLocalState();
       updateDDayUI();
       if (!currentUser || !db) return;
-      try {
-        setSyncStatus('syncing', '저장 중...');
-        const docRef = getProfileDocRef('nftc101_settings', 'examDates');
-        await setDoc(docRef, { d1, d2, updatedAt: Date.now() });
-        setSyncStatus('connected', '클라우드 동기화됨');
-      } catch (err) {
-        console.error('시험일 저장 오류:', err);
-        setSyncStatus('error', '저장 오류');
-      }
+      setSyncStatus('syncing', '저장 중...');
+      const docRef = doc(db, 'artifacts', appId, 'public', 'data', 'nftc101_settings', `examDates_${currentProfileId}`);
+      await setDoc(docRef, { d1, d2, updatedAt: Date.now() });
+      setSyncStatus('connected', '클라우드 동기화됨');
     }
 
     /* =====================================================================
@@ -2360,12 +2387,14 @@
        ===================================================================== */
     let currentMode = 'cloze'; // 'cloze' | 'flashcard'
     let selectedTopic = 'all'; // 'all' | 'nftc_101' ...
+    let isViewingStudy = false; // 첫 페이지에서는 목록을 숨기고, 주제 선택/전체 보기/검색 시에만 표시
     let searchQuery = '';
     let tableOnly = false;
     let revealedSet = new Set(); // key: `${item.id}_${blankIndex}`
     let fcItems = [...NFTC_DATA];
     let fcIndex = 0;
     let fcFlipped = false;
+    let pendingUploadTableId = null;
 
     /* =====================================================================
        5. 유틸리티 함수
@@ -2477,14 +2506,13 @@
     }
 
     /* =====================================================================
-       6. D-Day 계산 및 UI 갱신 (잘못된 날짜 방어)
+       6. D-Day 계산 및 UI 갱신
        ===================================================================== */
     function formatDDay(dateStr) {
       if (!dateStr) return '미설정';
-      const target = new Date(dateStr + 'T00:00:00');
-      if (Number.isNaN(target.getTime())) return '미설정';
       const today = new Date();
       today.setHours(0, 0, 0, 0);
+      const target = new Date(dateStr + 'T00:00:00');
       const diffMs = target - today;
       const diffDays = Math.round(diffMs / (1000 * 60 * 60 * 24));
       if (diffDays === 0) return 'D-Day';
@@ -2502,7 +2530,7 @@
     }
 
     /* =====================================================================
-       7. 대시보드 & 주제별 그리드 렌더링
+       7. 대시보드 & 2x2 주제별 그리드 렌더링
        ===================================================================== */
     function renderDashboard() {
       const total = NFTC_DATA.length;
@@ -2510,6 +2538,7 @@
       const mastCount = NFTC_DATA.filter((item) => masteredIds.has(item.id)).length;
       const totalTables = Object.keys(GITHUB_IMAGE_PATHS).length;
 
+      // 전체 진행률 = (암기 완료 + 마스터한 카드) / (전체 * 2)
       const percent = total > 0 ? Math.round(((memCount + mastCount) / (total * 2)) * 100) : 0;
 
       document.getElementById('overallPercentText').textContent = `${percent}%`;
@@ -2563,13 +2592,50 @@
         `;
       }).join('');
 
+      // Active topic banner
       const banner = document.getElementById('activeTopicBanner');
-      if (selectedTopic === 'all') {
+      if (!isViewingStudy && !searchQuery.trim() && !tableOnly) {
         banner.classList.add('hidden');
+      } else if (selectedTopic === 'all') {
+        document.getElementById('activeTopicLabel').textContent = searchQuery.trim()
+          ? `'${searchQuery.trim()}' 검색 결과`
+          : tableOnly
+            ? '표 이미지 조항 모아보기'
+            : '전체 조항 보기';
+        banner.classList.remove('hidden');
       } else {
         const found = TOPICS.find((t) => t.id === selectedTopic);
         document.getElementById('activeTopicLabel').textContent = found ? `${found.badge} · ${found.title}` : '';
         banner.classList.remove('hidden');
+      }
+    }
+
+    function updateStudyVisibility() {
+      const hasSearch = searchQuery.trim().length > 0;
+      const shouldShow = isViewingStudy || hasSearch || tableOnly;
+      const clozeSection = document.getElementById('clozeSection');
+      const flashcardSection = document.getElementById('flashcardSection');
+      const dashboard = document.querySelector('main > section:nth-of-type(1)');
+      const topicSection = document.querySelector('main > section:nth-of-type(2)');
+
+      // 특정 주제 페이지에 들어왔을 때는 대시보드·주제 목록을 숨겨 집중 학습 화면으로 전환
+      if (isViewingStudy && !hasSearch) {
+        if (dashboard) dashboard.classList.add('hidden');
+        if (topicSection) topicSection.classList.add('hidden');
+      } else {
+        if (dashboard) dashboard.classList.remove('hidden');
+        if (topicSection) topicSection.classList.remove('hidden');
+      }
+
+      if (!shouldShow) {
+        clozeSection.classList.add('hidden');
+        flashcardSection.classList.add('hidden');
+      } else if (currentMode === 'cloze') {
+        clozeSection.classList.remove('hidden');
+        flashcardSection.classList.add('hidden');
+      } else {
+        clozeSection.classList.add('hidden');
+        flashcardSection.classList.remove('hidden');
       }
     }
 
@@ -2616,7 +2682,7 @@
                 <span>${isMemorized ? '암기 완료' : '암기 체크'}</span>
               </button>
             </div>
-            <p class="text-sm sm:text-[15.5px] leading-8 text-slate-100 break-keep whitespace-pre-line">
+            <p class="text-sm sm:text-[15.5px] leading-8 text-slate-100 break-keep">
               ${renderClozeText(item)}
             </p>
             ${renderTableSlotHTML(item.tableId, item.tableTitle)}
@@ -2693,6 +2759,7 @@
     function renderAll() {
       renderDashboard();
       renderTopicGrid();
+      updateStudyVisibility();
       renderClozeList();
       syncFlashcardList(false);
     }
@@ -2718,7 +2785,7 @@
         profileModal.classList.add('hidden');
       });
       document.getElementById('saveProfileBtn').addEventListener('click', () => {
-        const nextId = sanitizeProfileId(profileInput.value);
+        const nextId = (profileInput.value || '').trim();
         if (!nextId) {
           showToast('사용할 아이디를 입력해 주세요.');
           return;
@@ -2726,7 +2793,6 @@
         currentProfileId = nextId;
         localStorage.setItem(PROFILE_LIST_KEY, currentProfileId);
         loadLocalState();
-        subscribeToCloudData();
         renderAll();
         profileModal.classList.add('hidden');
         showToast(`'${currentProfileId}' 아이디로 전환되었습니다.`);
@@ -2734,15 +2800,9 @@
       profileModal.addEventListener('click', (e) => {
         if (e.target === profileModal) profileModal.classList.add('hidden');
       });
-
-      // 1차 & 2차 시험일 변경 리스너
-      document.getElementById('examDate1').addEventListener('change', async (e) => {
-        await saveExamDatesToCloud(e.target.value, examDates.d2);
-        showToast('1차 시험일이 저장되었습니다.');
-      });
       document.getElementById('examDate2').addEventListener('change', async (e) => {
         await saveExamDatesToCloud(examDates.d1, e.target.value);
-        showToast('2차 시험일이 저장되었습니다.');
+        showToast('2차 시험일이 클라우드에 저장되었습니다.');
       });
 
       // Reset Progress Modal
@@ -2768,26 +2828,38 @@
       // Topic Filter Buttons
       document.getElementById('showAllTopicsBtn').addEventListener('click', () => {
         selectedTopic = 'all';
+        isViewingStudy = true;
         renderTopicGrid();
+        updateStudyVisibility();
         renderClozeList();
         syncFlashcardList(true);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       });
       document.getElementById('clearTopicFilterBtn').addEventListener('click', () => {
         selectedTopic = 'all';
+        isViewingStudy = false;
+        searchQuery = '';
+        tableOnly = false;
+        document.getElementById('searchInput').value = '';
+        document.getElementById('tableOnlyBtn').className = 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold border border-slate-700 bg-[#111827] text-slate-300 hover:border-rose-400 transition';
         renderTopicGrid();
+        updateStudyVisibility();
         renderClozeList();
         syncFlashcardList(true);
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       });
 
       document.getElementById('topicGrid').addEventListener('click', (e) => {
         const card = e.target.closest('button[data-topic-id]');
         if (!card) return;
         const topicId = card.getAttribute('data-topic-id');
-        selectedTopic = selectedTopic === topicId ? 'all' : topicId;
+        selectedTopic = topicId;
+        isViewingStudy = true;
         renderTopicGrid();
+        updateStudyVisibility();
         renderClozeList();
         syncFlashcardList(true);
-        document.getElementById('studyArea').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        window.scrollTo({ top: 0, behavior: 'smooth' });
       });
 
       // Mode Tabs
@@ -2798,8 +2870,7 @@
 
       tabCloze.addEventListener('click', () => {
         currentMode = 'cloze';
-        clozeSection.classList.remove('hidden');
-        flashcardSection.classList.add('hidden');
+        updateStudyVisibility();
         tabCloze.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition shadow-sm bg-slate-700 text-white';
         tabFlashcard.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition text-slate-400 hover:text-white';
         renderClozeList();
@@ -2807,8 +2878,7 @@
 
       tabFlashcard.addEventListener('click', () => {
         currentMode = 'flashcard';
-        flashcardSection.classList.remove('hidden');
-        clozeSection.classList.add('hidden');
+        updateStudyVisibility();
         tabFlashcard.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition shadow-sm bg-slate-700 text-white';
         tabCloze.className = 'px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition text-slate-400 hover:text-white';
         syncFlashcardList(false);
@@ -2817,6 +2887,8 @@
       // Search & Table Only Filter
       document.getElementById('searchInput').addEventListener('input', (e) => {
         searchQuery = e.target.value;
+        renderTopicGrid();
+        updateStudyVisibility();
         renderClozeList();
         syncFlashcardList(true);
       });
@@ -2829,6 +2901,8 @@
         } else {
           btn.className = 'inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold border border-slate-700 bg-[#111827] text-slate-300 hover:border-rose-400 transition';
         }
+        renderTopicGrid();
+        updateStudyVisibility();
         renderClozeList();
         syncFlashcardList(true);
       });
@@ -2888,32 +2962,14 @@
         showToast('카드를 무작위로 섞었습니다.');
       });
 
-      // Global Delegated Clicks (Cloze 부분 갱신 + Memorized Toggle + Image Zoom)
+      // Global Delegated Clicks (Cloze Toggle + Memorized Toggle + Image Slot Actions)
       document.addEventListener('click', async (e) => {
         const clozeBtn = e.target.closest('button[data-cloze-key]');
         if (clozeBtn) {
           const key = clozeBtn.getAttribute('data-cloze-key');
-          const lastSep = key.lastIndexOf('_');
-          const itemId = key.slice(0, lastSep);
-          const blankIdx = Number(key.slice(lastSep + 1));
-          const item = NFTC_DATA.find((d) => d.id === itemId);
-          if (!item) return;
-
-          const matches = item.text.match(/\{\{([^}]+)\}\}/g) || [];
-          const answer = matches[blankIdx] ? matches[blankIdx].slice(2, -2) : '';
-
-          if (revealedSet.has(key)) {
-            revealedSet.delete(key);
-            clozeBtn.className = 'cloze-btn cloze-hidden';
-            clozeBtn.textContent = '?';
-          } else {
-            revealedSet.add(key);
-            clozeBtn.className = 'cloze-btn cloze-revealed';
-            clozeBtn.textContent = answer;
-          }
-
-          const stats = countTotalBlanks(getFilteredData());
-          document.getElementById('clozeRevealedStat').textContent = `${stats.revealed} / ${stats.total}`;
+          if (revealedSet.has(key)) revealedSet.delete(key);
+          else revealedSet.add(key);
+          renderClozeList();
           return;
         }
 
@@ -2953,7 +3009,6 @@
        ===================================================================== */
     window.addEventListener('DOMContentLoaded', async () => {
       document.getElementById('totalCountText').textContent = NFTC_DATA.length;
-      document.getElementById('totalImageSlotText').textContent = Object.keys(GITHUB_IMAGE_PATHS).length;
       loadLocalState();
       bindEvents();
       renderAll();
