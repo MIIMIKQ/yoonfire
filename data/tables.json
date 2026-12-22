@@ -1,1 +1,1047 @@
+[
 
+Copy path
+
+0
+:
+{
+
+Copy path
+id
+:
+"table_2_1_1_1"
+
+Copy path
+topic
+:
+"NFTC 101 소화기구"
+
+Copy path
+title
+:
+"표 2.1.1.1 소화기구의 소화약제별 적응성"
+
+Copy path
+image
+:
+"./images/nftc101/table_2_1_1_1.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"소화기구"
+
+Copy path
+1
+:
+"소화약제"
+
+Copy path
+2
+:
+"적응성"
+
+Copy path
+3
+:
+"A급"
+
+Copy path
+4
+:
+"B급"
+
+Copy path
+5
+:
+"C급"
+
+Copy path
+6
+:
+"K급"
+
+Copy path
+7
+:
+"D급"
+
+Copy path
+8
+:
+"분말"
+
+Copy path
+9
+:
+"이산화탄소"
+
+Copy path
+10
+:
+"강화액"
+
+Copy path
+
+1
+:
+{
+
+Copy path
+id
+:
+"table_2_1_1_2"
+
+Copy path
+topic
+:
+"NFTC 101 소화기구"
+
+Copy path
+title
+:
+"표 2.1.1.2 특정소방대상물 별 소화기구의 능력단위"
+
+Copy path
+image
+:
+"./images/nftc101/table_2_1_1_2.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"소화기구"
+
+Copy path
+1
+:
+"능력단위"
+
+Copy path
+2
+:
+"특정소방대상물"
+
+Copy path
+3
+:
+"바닥면적"
+
+Copy path
+4
+:
+"소화기"
+
+Copy path
+
+2
+:
+{
+
+Copy path
+id
+:
+"table_2_1_1_3"
+
+Copy path
+topic
+:
+"NFTC 101 소화기구"
+
+Copy path
+title
+:
+"표 2.1.1.3 부속용도별로 추가해야 할 소화기구 및 자동소화장치"
+
+Copy path
+image
+:
+"./images/nftc101/table_2_1_1_3.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"부속용도"
+
+Copy path
+1
+:
+"추가"
+
+Copy path
+2
+:
+"소화기구"
+
+Copy path
+3
+:
+"자동소화장치"
+
+Copy path
+4
+:
+"보일러실"
+
+Copy path
+5
+:
+"전기실"
+
+Copy path
+6
+:
+"주방"
+
+Copy path
+
+3
+:
+{
+
+Copy path
+id
+:
+"table_2_1_2_4_3"
+
+Copy path
+topic
+:
+"NFTC 101 소화기구"
+
+Copy path
+title
+:
+"표 2.1.2.4.3 설치장소의 평상시 최고주위온도에 따른 감지부의 표시온도"
+
+Copy path
+image
+:
+"./images/nftc101/table_2_1_2_4_3.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"최고주위온도"
+
+Copy path
+1
+:
+"감지부"
+
+Copy path
+2
+:
+"표시온도"
+
+Copy path
+3
+:
+"가스"
+
+Copy path
+4
+:
+"분말"
+
+Copy path
+5
+:
+"고체에어로졸"
+
+Copy path
+6
+:
+"자동소화장치"
+
+Copy path
+
+4
+:
+{
+
+Copy path
+id
+:
+"table_2_7_2_1"
+
+Copy path
+topic
+:
+"NFTC 102 옥내소화전"
+
+Copy path
+title
+:
+"표 2.7.2 배선에 사용되는 전선의 종류 및 공사방법 - (1) 내화배선"
+
+Copy path
+image
+:
+"./images/nftc102/table_2_7_2_1.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"내화배선"
+
+Copy path
+1
+:
+"전선"
+
+Copy path
+2
+:
+"공사방법"
+
+Copy path
+3
+:
+"배선"
+
+Copy path
+4
+:
+"옥내소화전"
+
+Copy path
+
+5
+:
+{
+
+Copy path
+id
+:
+"table_2_7_2_2"
+
+Copy path
+topic
+:
+"NFTC 102 옥내소화전"
+
+Copy path
+title
+:
+"표 2.7.2 배선에 사용되는 전선의 종류 및 공사방법 - (2) 내열배선"
+
+Copy path
+image
+:
+"./images/nftc102/table_2_7_2_2.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"내열배선"
+
+Copy path
+1
+:
+"전선"
+
+Copy path
+2
+:
+"공사방법"
+
+Copy path
+3
+:
+"배선"
+
+Copy path
+4
+:
+"옥내소화전"
+
+Copy path
+
+6
+:
+{
+
+Copy path
+id
+:
+"table_103_2_1_1_1"
+
+Copy path
+topic
+:
+"NFTC 103 스프링클러"
+
+Copy path
+title
+:
+"표 2.1.1.1 스프링클러설비의 설치장소별 스프링클러헤드의 기준개수"
+
+Copy path
+image
+:
+"./images/nftc103/table_103_2_1_1_1.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"스프링클러"
+
+Copy path
+1
+:
+"설치장소"
+
+Copy path
+2
+:
+"기준개수"
+
+Copy path
+3
+:
+"수원"
+
+Copy path
+4
+:
+"폐쇄형"
+
+Copy path
+
+7
+:
+{
+
+Copy path
+id
+:
+"table_103_2_5_3_3"
+
+Copy path
+topic
+:
+"NFTC 103 스프링클러"
+
+Copy path
+title
+:
+"표 2.5.3.3 스프링클러헤드 수별 급수관의 구경"
+
+Copy path
+image
+:
+"./images/nftc103/table_103_2_5_3_3.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"스프링클러"
+
+Copy path
+1
+:
+"헤드 수"
+
+Copy path
+2
+:
+"급수관"
+
+Copy path
+3
+:
+"구경"
+
+Copy path
+4
+:
+"배관"
+
+Copy path
+
+8
+:
+{
+
+Copy path
+id
+:
+"table_103_2_7_6"
+
+Copy path
+topic
+:
+"NFTC 103 스프링클러"
+
+Copy path
+title
+:
+"표 2.7.6 설치장소의 평상시 최고 주위온도에 따른 폐쇄형스프링클러헤드의 표시온도"
+
+Copy path
+image
+:
+"./images/nftc103/table_103_2_7_6.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"최고 주위온도"
+
+Copy path
+1
+:
+"폐쇄형"
+
+Copy path
+2
+:
+"스프링클러헤드"
+
+Copy path
+3
+:
+"표시온도"
+
+Copy path
+
+9
+:
+{
+
+Copy path
+id
+:
+"table_103_2_7_8"
+
+Copy path
+topic
+:
+"NFTC 103 스프링클러"
+
+Copy path
+title
+:
+"표 2.7.8 보의 수평거리에 따른 스프링클러헤드의 수직거리"
+
+Copy path
+image
+:
+"./images/nftc103/table_103_2_7_8.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"보"
+
+Copy path
+1
+:
+"수평거리"
+
+Copy path
+2
+:
+"수직거리"
+
+Copy path
+3
+:
+"스프링클러헤드"
+
+Copy path
+
+10
+:
+{
+
+Copy path
+id
+:
+"table_103a_2_5_3_3"
+
+Copy path
+topic
+:
+"NFTC 103A 간이스프링클러"
+
+Copy path
+title
+:
+"표 2.5.3.3 간이헤드 수별 급수관의 구경"
+
+Copy path
+image
+:
+"./images/nftc103a/table_103a_2_5_3_3.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"간이스프링클러"
+
+Copy path
+1
+:
+"간이헤드"
+
+Copy path
+2
+:
+"급수관"
+
+Copy path
+3
+:
+"구경"
+
+Copy path
+4
+:
+"배관"
+
+Copy path
+
+11
+:
+{
+
+Copy path
+id
+:
+"table_103a_2_6_1_6"
+
+Copy path
+topic
+:
+"NFTC 103A 간이스프링클러"
+
+Copy path
+title
+:
+"표 2.6.1.6 보의 수평거리에 따른 간이스프링클러헤드의 수직거리"
+
+Copy path
+image
+:
+"./images/nftc103a/table_103a_2_6_1_6.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"간이스프링클러"
+
+Copy path
+1
+:
+"보"
+
+Copy path
+2
+:
+"수평거리"
+
+Copy path
+3
+:
+"수직거리"
+
+Copy path
+
+12
+:
+{
+
+Copy path
+id
+:
+"table_103b_2_2_1"
+
+Copy path
+topic
+:
+"NFTC 103B 화재조기진압용 스프링클러"
+
+Copy path
+title
+:
+"표 2.2.1 화재조기진압용 스프링클러헤드의 최소방사압력(㎫)"
+
+Copy path
+image
+:
+"./images/nftc103b/table_103b_2_2_1.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"화재조기진압용"
+
+Copy path
+1
+:
+"ESFR"
+
+Copy path
+2
+:
+"최소방사압력"
+
+Copy path
+3
+:
+"수원"
+
+Copy path
+
+13
+:
+{
+
+Copy path
+id
+:
+"fig_103b_2_7_1_8_1"
+
+Copy path
+topic
+:
+"NFTC 103B 화재조기진압용 스프링클러"
+
+Copy path
+title
+:
+"그림 2.7.1.8(1) 보 또는 기타 장애물 위에 헤드가 설치된 경우의 반사판 위치"
+
+Copy path
+image
+:
+"./images/nftc103b/fig_103b_2_7_1_8_1.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"화재조기진압용"
+
+Copy path
+1
+:
+"장애물"
+
+Copy path
+2
+:
+"반사판"
+
+Copy path
+3
+:
+"위치"
+
+Copy path
+4
+:
+"보"
+
+Copy path
+
+14
+:
+{
+
+Copy path
+id
+:
+"fig_103b_2_7_1_8_2"
+
+Copy path
+topic
+:
+"NFTC 103B 화재조기진압용 스프링클러"
+
+Copy path
+title
+:
+"그림 2.7.1.8(2) 장애물이 헤드 아래에 연속적으로 설치된 경우의 반사판 위치"
+
+Copy path
+image
+:
+"./images/nftc103b/fig_103b_2_7_1_8_2.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"화재조기진압용"
+
+Copy path
+1
+:
+"장애물"
+
+Copy path
+2
+:
+"연속"
+
+Copy path
+3
+:
+"반사판"
+
+Copy path
+4
+:
+"위치"
+
+Copy path
+
+15
+:
+{
+
+Copy path
+id
+:
+"fig_103b_2_7_1_8_3"
+
+Copy path
+topic
+:
+"NFTC 103B 화재조기진압용 스프링클러"
+
+Copy path
+title
+:
+"그림 2.7.1.8(3) 장애물 아래에 설치되는 헤드 반사판의 위치"
+
+Copy path
+image
+:
+"./images/nftc103b/fig_103b_2_7_1_8_3.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"화재조기진압용"
+
+Copy path
+1
+:
+"장애물"
+
+Copy path
+2
+:
+"반사판"
+
+Copy path
+3
+:
+"아래"
+
+Copy path
+
+16
+:
+{
+
+Copy path
+id
+:
+"table_103b_2_7_1_8_1"
+
+Copy path
+topic
+:
+"NFTC 103B 화재조기진압용 스프링클러"
+
+Copy path
+title
+:
+"표 2.7.1.8(1) 보 또는 기타 장애물 아래에 헤드가 설치된 경우의 반사판 위치"
+
+Copy path
+image
+:
+"./images/nftc103b/table_103b_2_7_1_8_1.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"화재조기진압용"
+
+Copy path
+1
+:
+"보"
+
+Copy path
+2
+:
+"장애물"
+
+Copy path
+3
+:
+"반사판"
+
+Copy path
+4
+:
+"위치"
+
+Copy path
+
+17
+:
+{
+
+Copy path
+id
+:
+"table_103b_2_7_1_8_2"
+
+Copy path
+topic
+:
+"NFTC 103B 화재조기진압용 스프링클러"
+
+Copy path
+title
+:
+"표 2.7.1.8(2) 저장물 위에 장애물이 있는 경우의 헤드 설치 기준"
+
+Copy path
+image
+:
+"./images/nftc103b/table_103b_2_7_1_8_2.png"
+
+Copy path
+
+keywords
+:
+[
+
+Copy path
+0
+:
+"화재조기진압용"
+
+Copy path
+1
+:
+"저장물"
+
+Copy path
+2
+:
+"장애물"
+
+Copy path
+3
+:
+"헤드 설치 기준"
